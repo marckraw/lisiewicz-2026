@@ -7,6 +7,7 @@ import Services from "@/components/sections/Services";
 import Process from "@/components/sections/Process";
 import Testimonials from "@/components/sections/Testimonials";
 import Instagram from "@/components/sections/Instagram";
+import Configurator from "@/components/sections/Configurator";
 import Contact from "@/components/sections/Contact";
 import { SITE_NAME } from "@/lib/constants";
 
@@ -18,6 +19,7 @@ export default function Home() {
         <Hero />
         <About />
         <Portfolio />
+        <Configurator />
         <Services />
         <Process />
         <Testimonials />

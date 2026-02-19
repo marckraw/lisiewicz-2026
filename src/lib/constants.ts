@@ -10,6 +10,7 @@ export const LOCATION = "Polska";
 export const NAV_ITEMS = [
   { label: "O nas", href: "#o-nas" },
   { label: "Portfolio", href: "#portfolio" },
+  { label: "Konfigurator", href: "#konfigurator" },
   { label: "Usługi", href: "#uslugi" },
   { label: "Proces", href: "#proces" },
   { label: "Kontakt", href: "#kontakt" },
