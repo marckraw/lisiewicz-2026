@@ -9,8 +9,6 @@ import Button from "@/components/ui/Button";
 import {
   WOOD_OPTIONS,
   FINISH_OPTIONS,
-  type WoodOption,
-  type FinishOption,
 } from "@/data/configurator";
 
 export default function Configurator() {
@@ -86,7 +84,7 @@ export default function Configurator() {
             <h3 className="mb-6 text-center font-serif text-2xl font-bold text-foreground">
               Wybierz drewno
             </h3>
-            <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
+            <div className="grid grid-cols-2 gap-4 md:mx-auto md:max-w-3xl md:grid-cols-2 md:gap-6">
               {WOOD_OPTIONS.map((wood) => (
                 <ResourceCard
                   key={wood.id}
