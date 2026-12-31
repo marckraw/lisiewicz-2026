@@ -30,7 +30,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="mb-6 font-serif text-4xl font-bold leading-tight text-white md:text-6xl lg:text-7xl"
         >
-          Meble Na Wymiar
+          Meble Na Wymiar test
           <br />
           <span className="text-accent">Tworzone z Pasją</span>
         </motion.h1>
