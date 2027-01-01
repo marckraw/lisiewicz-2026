@@ -3,7 +3,7 @@ export const SITE_TAGLINE = "Meble Na Wymiar";
 export const CRAFTSMAN_NAME = "Hubert Lisiewicz";
 export const INSTAGRAM_URL = "https://www.instagram.com/lisiewicz_design/";
 export const INSTAGRAM_HANDLE = "@lisiewicz_design";
-export const PHONE_NUMBER = "+48 XXX XXX XXX";
+export const PHONE_NUMBER = "+48 667 223 729";
 export const EMAIL = "kontakt@lisiewiczdesign.pl";
 export const LOCATION = "Polska";
 

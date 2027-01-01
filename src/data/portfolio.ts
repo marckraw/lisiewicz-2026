@@ -27,6 +27,15 @@ export const PORTFOLIO_CATEGORIES: { value: PortfolioCategory; label: string }[]
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: 13,
+    title: "Stół rzeźbiarski",
+    category: "stoly",
+    description: "Owalny blat i dwie organiczne, asymetryczne nogi tworzą wyjątkową, rzeźbiarską formę. Aranżacja wnętrza ma charakter wizualizacyjny.",
+    image: "/images/portfolio/stol-rzezbiarski.webp",
+    width: 1448,
+    height: 1086,
+  },
+  {
     id: 1,
     title: "River Table ze złotą żywicą",
     category: "stoly",
@@ -86,15 +95,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     category: "szafki",
     description: "Otwarty regał z jesionu z metalowymi elementami — połączenie ciepła drewna i industrialu.",
     image: "/images/portfolio/bookshelf.jpg",
-    width: 800,
-    height: 600,
-  },
-  {
-    id: 8,
-    title: "Deska do serwowania",
-    category: "inne",
-    description: "Ręcznie wykonana deska do serwowania z egzotycznych gatunków drewna z żywicą.",
-    image: "/images/portfolio/serving-board.jpg",
     width: 800,
     height: 600,
   },

@@ -9,7 +9,7 @@ const INSTAGRAM_IMAGES = [
   { src: "/images/instagram/ig-1.jpg", alt: "Projekt Lisiewicz Design" },
   { src: "/images/instagram/ig-2.jpg", alt: "Stół z żywicą epoksydową" },
   { src: "/images/instagram/ig-3.jpg", alt: "Warsztat stolarski" },
-  { src: "/images/instagram/ig-4.jpg", alt: "Meble na wymiar" },
+  { src: "/images/portfolio/stol-rzezbiarski.webp", alt: "Stół rzeźbiarski Lisiewicz Design" },
   { src: "/images/instagram/ig-5.jpg", alt: "Detale drewniane" },
   { src: "/images/instagram/ig-6.jpg", alt: "Gotowy projekt" },
 ];
