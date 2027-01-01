@@ -125,13 +125,4 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     width: 800,
     height: 600,
   },
-  {
-    id: 12,
-    title: "Donica ogrodowa",
-    category: "inne",
-    description: "Wielkoformatowa donica z drewna akacjowego impregnowanego naturalnym olejem.",
-    image: "/images/portfolio/garden-planter.jpg",
-    width: 800,
-    height: 600,
-  },
 ];
