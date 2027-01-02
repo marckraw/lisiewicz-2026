@@ -27,6 +27,15 @@ export const PORTFOLIO_CATEGORIES: { value: PortfolioCategory; label: string }[]
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
+    id: 14,
+    title: "Komoda w ciemnym wykończeniu",
+    category: "szafki",
+    description: "Czterofrontowa komoda o minimalistycznej formie, z widocznym rysunkiem drewna i charakterystyczną podstawą z krzyżowymi wspornikami.",
+    image: "/images/portfolio/komoda-ciemna.webp",
+    width: 1152,
+    height: 1536,
+  },
+  {
     id: 13,
     title: "Stół rzeźbiarski",
     category: "stoly",
