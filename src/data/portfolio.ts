@@ -12,6 +12,8 @@ export interface PortfolioItem {
   category: Exclude<PortfolioCategory, "wszystkie">;
   description: string;
   image: string;
+  video?: string;
+  featured?: boolean;
   width: number;
   height: number;
 }
@@ -27,22 +29,24 @@ export const PORTFOLIO_CATEGORIES: { value: PortfolioCategory; label: string }[]
 
 export const PORTFOLIO_ITEMS: PortfolioItem[] = [
   {
-    id: 14,
-    title: "Komoda w ciemnym wykończeniu",
-    category: "szafki",
-    description: "Czterofrontowa komoda o minimalistycznej formie, z widocznym rysunkiem drewna i charakterystyczną podstawą z krzyżowymi wspornikami.",
-    image: "/images/portfolio/komoda-ciemna.webp",
-    width: 1152,
-    height: 1536,
-  },
-  {
     id: 13,
+    featured: true,
     title: "Stół rzeźbiarski",
     category: "stoly",
     description: "Owalny blat i dwie organiczne, asymetryczne nogi tworzą wyjątkową, rzeźbiarską formę. Aranżacja wnętrza ma charakter wizualizacyjny.",
     image: "/images/portfolio/stol-rzezbiarski.webp",
     width: 1448,
     height: 1086,
+  },
+  {
+    id: 14,
+    title: "Komoda w ciemnym wykończeniu",
+    category: "szafki",
+    description: "Czterofrontowa komoda o minimalistycznej formie, z widocznym rysunkiem drewna i charakterystyczną podstawą z krzyżowymi wspornikami.",
+    image: "/images/portfolio/komoda-ciemna.webp",
+    video: "/videos/portfolio/komoda-ciemna.mp4",
+    width: 1152,
+    height: 1536,
   },
   {
     id: 1,
